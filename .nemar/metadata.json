@@ -1,0 +1,96 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Liu, Jia": {
+      "orcid": "0000-0003-1415-1195",
+      "affiliations": [
+        {
+          "name": "CIBCI Centre, Australian AI Institute, School of Computer Science, Faculty of Engineering and Information Technology, University of Technology Sydney"
+        }
+      ]
+    },
+    "Do, Tien‑Thong Nguyen": {
+      "orcid": "0000-0002-8597-5944",
+      "affiliations": [
+        {
+          "name": "CIBCI Centre, Australian AI Institute, School of Computer Science, Faculty of Engineering and Information Technology, University of Technology Sydney"
+        }
+      ]
+    },
+    "Lin, Chin-Teng": {
+      "orcid": "0000-0001-8371-8197",
+      "affiliations": [
+        {
+          "name": "CIBCI Centre, Australian AI Institute, School of Computer Science, Faculty of Engineering and Information Technology, University of Technology Sydney"
+        }
+      ]
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.7910/DVN/P7LMZH",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1109/SSCI47803.2020.9308389",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "10.1038/s41598-021-92246-4",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001180",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001180",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Mobile Brain/Body Imaging dataset of Active Navigation tasks",
+  "license": "CC0-1.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "6.82 GB (69 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".json",
+    ".tsv",
+    ".vhdr",
+    ".vmrk",
+    ".yml"
+  ],
+  "description": "A Mobile Brain/Body Imaging (MoBI) dataset of high-density EEG recorded while participants physically performed a spatial navigation task in head-mounted virtual reality. The BIDS release contains 34 EEG recordings from 14 subject labels (about 15.9 h at 500 Hz), converted from Lab Streaming Layer XDF files. Only the raw EEG streams are included; marker, motion and other streams, as well as preprocessed data, trial-wise data and code from the upstream record, are not part of this release. It supports research on human brain dynamics during active, physically embodied navigation.",
+  "methods_description": "High-density EEG was recorded with synchronization to a head-mounted virtual reality display while participants physically moved through a spatial navigation task. Recordings were stored as Lab Streaming Layer XDF files and converted to BrainVision float32 format at 500 Hz with MNE-Python and mne-bids, without filtering or re-referencing.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "Mobile Brain/Body Imaging"
+    },
+    {
+      "term": "spatial navigation"
+    },
+    {
+      "term": "virtual reality"
+    },
+    {
+      "term": "active navigation"
+    }
+  ],
+  "source_hash": "cc1be0d3c0c34d5ce8376b6960ca7864b85477b6ddbc9c57536ffb85dc7096f3"
+}
