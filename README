@@ -26,6 +26,7 @@ Participant count: the upstream record's description states no participant count
 - The file names carry no task name; the task label `mobilebodyimagingactivenavigation` was taken from the upstream record title in condensed form.
 - Channels of the XDF stream whose unit is not microvolts (unit milliGs: ACC_X, ACC_Y, ACC_Z) are not included, because this release stores EEG channels in microvolts only.
 - Each XDF file holds one EEG stream; the sampling rate is the stream's nominal rate (no clock synchronisation or resampling was applied). Marker, motion and other streams stored in the XDF files are not part of this release.
+- The upstream record offers both raw and preprocessed EEG data; only the raw recordings (the XDF files) are in this release, and no preprocessed data was added.
 
 ## What was left out
 Everything in the upstream record that is not one of the recording files above (its file list is on the record page). See the upstream record above for those files. No per-subject demographics were added: `participants.tsv` lists the subject labels only.
