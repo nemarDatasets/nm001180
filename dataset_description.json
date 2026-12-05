@@ -1,0 +1,28 @@
+{
+  "Name": "Mobile Brain/Body Imaging dataset of Active Navigation tasks",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC0-1.0",
+  "Authors": [
+    "Liu, Jia",
+    "Do, Tien‑Thong Nguyen",
+    "Lin, Chin-Teng"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.7910/DVN/P7LMZH",
+      "URL": "https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/P7LMZH"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1109/SSCI47803.2020.9308389",
+    "https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/P7LMZH",
+    "https://doi.org/10.1038/s41598-021-92246-4",
+    "https://doi.org/10.1109/ssci47803.2020.9308389"
+  ],
+  "EthicsApprovals": [
+    "The local university ethics committee approved the protocol."
+  ],
+  "Version": "1.0.1",
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}

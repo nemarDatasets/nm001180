@@ -1,0 +1,44 @@
+# Mobile Brain/Body Imaging dataset of Active Navigation tasks
+
+## What this dataset is
+
+BIDS (raw) EEG dataset: Mobile Brain/Body Imaging dataset of Active Navigation tasks. This deposit contains 14 participant(s); 34 EEG recording(s); task(s): mobilebodyimagingactivenavigation. Source record: https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/P7LMZH.
+This dataset contains raw EEG data, preprocessed EEG data, trial-wise data, and the code for preprocessing. We adapted the Mobile Brain/Body Imaging (MoBI) approach for physical movement of the participants. High-density EEG was recorded with synchronization to head-mounted virtual reality (VR) while participants physically performed a spatial navigation task.
+
+This BIDS dataset contains 34 recordings from 14 subject labels, 15.9 h of data in total (measured from the file headers).
+
+
+## Citation and contact
+
+Liu, Jia, Do, Tien‑Thong Nguyen, Lin, Chin-Teng. "Mobile Brain/Body Imaging dataset of Active Navigation tasks". https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/P7LMZH. This deposit is a BIDS conversion of that release (recordings rewritten as BrainVision float32; see What was converted).
+
+## Source
+Upstream record: Mobile Brain/Body Imaging dataset of Active Navigation tasks, https://doi.org/10.7910/DVN/P7LMZH (CC0-1.0), retrieved 2026-12-05.
+Associated publication: https://doi.org/10.1109/SSCI47803.2020.9308389
+Participant count: the upstream record's description states no participant count (its paper or other files may); the 14 subject labels come from the upstream file and folder names, and no mapping of labels to participants was added or inferred.
+
+## What was converted
+- Every recording file of the type above found in the upstream record, one BIDS recording per upstream file. Subject, session and run labels come from the upstream file and folder names; the task label comes from the upstream record title (below).
+- The 34 upstream recording files (Lab Streaming Layer XDF) were read with `bin/xdfmini.py (XDF stream header: nominal rate, channel labels, units)` and rewritten as BrainVision files (`.vhdr/.vmrk/.eeg`, IEEE float32) with MNE-Python and mne-bids. Sampling rate, channel names and units come from the source files (units stored in the XDF stream header (microvolts)); sampling rate(s) in this release: 500 Hz. Read back from the BrainVision files, the first and the last 30 000 samples of every recording agree with the source to float32 precision (largest relative difference 5.9e-08).
+- No filtering, resampling or re-referencing was applied here and no microvolt channel was removed. All channels are typed EEG (no EOG/ECG/EMG/trigger-like channel names were found).
+- Recording dates and subject fields were removed from the headers. Electrode coordinates that the file readers derive from default layouts are not included.
+- No event markers were read from the source files; no `events.tsv` content was added.
+- The file names carry no task name; the task label `mobilebodyimagingactivenavigation` was taken from the upstream record title in condensed form.
+- Channels of the XDF stream whose unit is not microvolts (unit milliGs: ACC_X, ACC_Y, ACC_Z) are not included, because this release stores EEG channels in microvolts only.
+- Each XDF file holds one EEG stream; the sampling rate is the stream's nominal rate (no clock synchronisation or resampling was applied). Marker, motion and other streams stored in the XDF files are not part of this release.
+
+## What was left out
+Everything in the upstream record that is not one of the recording files above (its file list is on the record page). See the upstream record above for those files. No per-subject demographics were added: `participants.tsv` lists the subject labels only.
+
+## Conversion
+
+Packaged as BIDS EEG (`DatasetType`: `raw`) with BIDS sidecars; signal values were carried over to float32 as described in What was converted. Sidecar sampling frequency: 500.0 Hz.
+
+## Licence and ethics status (2026-12-05)
+
+- Licence recorded for this deposit: CC0-1.0 (matching the open licence stated by the source record).
+- Ethics approvals recorded in dataset_description.json: The local university ethics committee approved the protocol.
+
+## At a glance
+
+- 14 participant(s); 34 EEG recording(s); task(s): mobilebodyimagingactivenavigation; device (sidecar): n/a; sampling 500.0 Hz (values carried over to float32; details in What was converted).
