@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Mobile Brain/Body Imaging dataset of Active Navigation tasks",
+  "description": "A Mobile Brain/Body Imaging (MoBI) EEG dataset of active spatial navigation. High-density EEG was recorded with synchronization to head-mounted virtual reality while participants physically performed a navigation task. This BIDS release contains 34 raw recordings from 14 subject labels sampled at 500 Hz, converted from the original Harvard Dataverse deposit.",
+  "methods_description": "High-density EEG was recorded using the Mobile Brain/Body Imaging approach, synchronized with a head-mounted virtual reality display while participants physically navigated. Original Lab Streaming Layer XDF recordings were converted to BrainVision format (float32) with MNE-Python and mne-bids, without filtering or resampling.",
+  "license": "CC0-1.0",
+  "dataset_type": "raw",
   "authors": {
     "Liu, Jia": {
       "orcid": "0000-0003-1415-1195",
@@ -27,6 +32,26 @@
       ]
     }
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "Mobile Brain/Body Imaging"
+    },
+    {
+      "term": "virtual reality"
+    },
+    {
+      "term": "spatial navigation"
+    },
+    {
+      "term": "active navigation"
+    },
+    {
+      "term": "cognitive load"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.7910/DVN/P7LMZH",
@@ -36,7 +61,7 @@
     {
       "identifier": "10.1109/SSCI47803.2020.9308389",
       "identifier_type": "DOI",
-      "relation_type": "References"
+      "relation_type": "IsDescribedBy"
     },
     {
       "identifier": "10.1038/s41598-021-92246-4",
@@ -54,14 +79,11 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Mobile Brain/Body Imaging dataset of Active Navigation tasks",
-  "license": "CC0-1.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "6.82 GB (69 files)"
   ],
@@ -73,24 +95,5 @@
     ".vmrk",
     ".yml"
   ],
-  "description": "A Mobile Brain/Body Imaging (MoBI) dataset of high-density EEG recorded while participants physically performed a spatial navigation task in head-mounted virtual reality. The BIDS release contains 34 EEG recordings from 14 subject labels (about 15.9 h at 500 Hz), converted from Lab Streaming Layer XDF files. Only the raw EEG streams are included; marker, motion and other streams, as well as preprocessed data, trial-wise data and code from the upstream record, are not part of this release. It supports research on human brain dynamics during active, physically embodied navigation.",
-  "methods_description": "High-density EEG was recorded with synchronization to a head-mounted virtual reality display while participants physically moved through a spatial navigation task. Recordings were stored as Lab Streaming Layer XDF files and converted to BrainVision float32 format at 500 Hz with MNE-Python and mne-bids, without filtering or re-referencing.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "Mobile Brain/Body Imaging"
-    },
-    {
-      "term": "spatial navigation"
-    },
-    {
-      "term": "virtual reality"
-    },
-    {
-      "term": "active navigation"
-    }
-  ],
-  "source_hash": "cc1be0d3c0c34d5ce8376b6960ca7864b85477b6ddbc9c57536ffb85dc7096f3"
+  "source_hash": "e026b827988d88ab668b2d3e9c2e349101483b938d6eb0dc70deca3f3e145405"
 }
