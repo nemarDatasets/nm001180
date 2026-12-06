@@ -25,5 +25,6 @@
     "The local university ethics committee approved the protocol."
   ],
   "Version": "1.0.3",
-  "HowToAcknowledge": "Please cite Liu, Do, & Lin (2023, Harvard Dataverse, https://doi.org/10.7910/DVN/P7LMZH), Do, Lin, & Gramann (2021, Scientific Reports, https://doi.org/10.1038/s41598-021-92246-4), and Do et al. (2020, IEEE SSCI, https://doi.org/10.1109/SSCI47803.2020.9308389)."
+  "HowToAcknowledge": "Please cite Liu, Do, & Lin (2023, Harvard Dataverse, https://doi.org/10.7910/DVN/P7LMZH), Do, Lin, & Gramann (2021, Scientific Reports, https://doi.org/10.1038/s41598-021-92246-4), and Do et al. (2020, IEEE SSCI, https://doi.org/10.1109/SSCI47803.2020.9308389).",
+  "DatasetDOI": "10.82901/nemar.nm001180"
 }
