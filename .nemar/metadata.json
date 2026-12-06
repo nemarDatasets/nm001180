@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Mobile Brain/Body Imaging dataset of Active Navigation tasks",
-  "description": "A Mobile Brain/Body Imaging (MoBI) EEG dataset of active spatial navigation. High-density EEG was recorded with synchronization to head-mounted virtual reality while participants physically performed a navigation task. This BIDS release contains 34 raw recordings from 14 subject labels sampled at 500 Hz, converted from the original Harvard Dataverse deposit.",
-  "methods_description": "High-density EEG was recorded using the Mobile Brain/Body Imaging approach, synchronized with a head-mounted virtual reality display while participants physically navigated. Original Lab Streaming Layer XDF recordings were converted to BrainVision format (float32) with MNE-Python and mne-bids, without filtering or resampling.",
+  "description": "A BIDS-formatted mobile brain/body imaging (MoBI) dataset of 64-channel EEG recorded while healthy adults performed active spatial navigation in a virtual reality environment at the University of Technology Sydney. It converts raw Lab Streaming Layer XDF recordings from 14 participants into BrainVision files, with synchronized Unity VR navigation and workload event markers. Reference-frame proclivity scores are included in the participant metadata.",
+  "methods_description": "EEG was recorded at 500 Hz with a 64-channel equidistant EASYCAP and a wireless Brain Products LiveAmp amplifier, referenced online to the electrode closest to FCz. Raw XDF streams were converted losslessly to BrainVision format. Events were extracted from the Unity 'Workload Experiment' LSL marker stream and aligned to the first EEG sample.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -37,19 +37,19 @@
       "term": "EEG"
     },
     {
-      "term": "Mobile Brain/Body Imaging"
-    },
-    {
-      "term": "virtual reality"
+      "term": "mobile brain/body imaging"
     },
     {
       "term": "spatial navigation"
     },
     {
-      "term": "active navigation"
+      "term": "virtual reality"
     },
     {
-      "term": "cognitive load"
+      "term": "cognitive workload"
+    },
+    {
+      "term": "Lab Streaming Layer"
     }
   ],
   "related_identifiers": [
@@ -66,6 +66,16 @@
     {
       "identifier": "10.1109/SSCI47803.2020.9308389",
       "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001180",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001180",
+      "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
     }
   ],
@@ -85,5 +95,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "e026b827988d88ab668b2d3e9c2e349101483b938d6eb0dc70deca3f3e145405"
+  "source_hash": "2b506f2d6a9eb95b50be4847b92831850820397731a053ec27a952e9e64af11c"
 }
