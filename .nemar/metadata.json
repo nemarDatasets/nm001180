@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Mobile Brain/Body Imaging dataset of Active Navigation tasks",
-  "description": "A BIDS-formatted mobile brain/body imaging (MoBI) dataset of 64-channel EEG recorded while healthy adults performed active spatial navigation in a virtual reality environment at the University of Technology Sydney. It converts raw Lab Streaming Layer XDF recordings from 14 participants into BrainVision files, with synchronized Unity VR navigation and workload event markers. Reference-frame proclivity scores are included in the participant metadata.",
-  "methods_description": "EEG was recorded at 500 Hz with a 64-channel equidistant EASYCAP and a wireless Brain Products LiveAmp amplifier, referenced online to the electrode closest to FCz. Raw XDF streams were converted losslessly to BrainVision format. Events were extracted from the Unity 'Workload Experiment' LSL marker stream and aligned to the first EEG sample.",
+  "description": "A Mobile Brain/Body Imaging (MoBI) dataset of 64-channel EEG recorded while healthy adults performed active spatial navigation tasks in a virtual reality environment at the University of Technology Sydney. This BIDS-EEG conversion contains raw LSL/XDF recordings from 14 of the 18 original participants (34 recordings), with synchronized Unity VR navigation and workload event markers and reference-frame proclivity scores in the participants file.",
+  "methods_description": "EEG was recorded at 500 Hz with a 64-channel equidistant EASYCAP and a wireless Brain Products LiveAmp amplifier, referenced online to the electrode closest to FCz. Raw XDF streams were converted losslessly to BrainVision format. Event markers from the Unity 'Workload Experiment' LSL stream were extracted relative to the first EEG sample. Accelerometer channels were excluded.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -37,7 +37,7 @@
       "term": "EEG"
     },
     {
-      "term": "mobile brain/body imaging"
+      "term": "Mobile Brain/Body Imaging"
     },
     {
       "term": "spatial navigation"
@@ -90,10 +90,11 @@
   "formats": [
     ".eeg",
     ".json",
+    ".md",
     ".tsv",
     ".vhdr",
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "2b506f2d6a9eb95b50be4847b92831850820397731a053ec27a952e9e64af11c"
+  "source_hash": "26152ba2aa752fea3a7040fc5a8fc197212d1e7169dd67eda933b4d6b425c1d7"
 }
