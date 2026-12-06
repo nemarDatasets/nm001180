@@ -59,23 +59,13 @@
       "relation_type": "IsDerivedFrom"
     },
     {
-      "identifier": "10.1109/SSCI47803.2020.9308389",
-      "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
-    },
-    {
       "identifier": "10.1038/s41598-021-92246-4",
       "identifier_type": "DOI",
-      "relation_type": "References"
-    },
-    {
-      "identifier": "https://github.com/nemarDatasets/nm001180",
-      "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
     },
     {
-      "identifier": "https://nemar.org/dataset/nm001180",
-      "identifier_type": "URL",
+      "identifier": "10.1109/SSCI47803.2020.9308389",
+      "identifier_type": "DOI",
       "relation_type": "IsDescribedBy"
     }
   ],

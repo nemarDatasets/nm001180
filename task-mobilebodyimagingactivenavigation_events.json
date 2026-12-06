@@ -1,0 +1,16 @@
+{
+  "onset": {
+    "Description": "Event onset in seconds relative to the first EEG sample timestamp in the LSL XDF file.",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "Event duration in seconds (0 for instantaneous Unity LSL marker).",
+    "Units": "s"
+  },
+  "sample": {
+    "Description": "Zero-based EEG sample index corresponding to onset at 500 Hz."
+  },
+  "value": {
+    "Description": "Event marker string from the Lab Streaming Layer 'Workload Experiment' (type='Markers') Unity VR stream (e.g. WaitingForUser, Landmark_*_Disappeared, Landmark*recallingShowed, UserAnsweredQuestion, Landmark*Recalled, UserStartWalking, CollideWithSphere1..20, LastArrowReached, AttentionMessageDisplayed/Disappeared, Item*Appeared)."
+  }
+}

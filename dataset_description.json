@@ -11,18 +11,19 @@
   "SourceDatasets": [
     {
       "DOI": "10.7910/DVN/P7LMZH",
-      "URL": "https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/P7LMZH"
+      "URL": "https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/P7LMZH",
+      "Version": "1.0"
     }
   ],
   "ReferencesAndLinks": [
-    "https://doi.org/10.1109/SSCI47803.2020.9308389",
-    "https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/P7LMZH",
     "https://doi.org/10.1038/s41598-021-92246-4",
-    "https://doi.org/10.1109/ssci47803.2020.9308389"
+    "https://doi.org/10.1109/SSCI47803.2020.9308389",
+    "https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/P7LMZH"
   ],
   "EthicsApprovals": [
+    "The protocol was approved by the University of Technology Sydney (UTS) (grant number: UTS HREC REF NO. ETH17-2095).",
     "The local university ethics committee approved the protocol."
   ],
-  "Version": "1.0.2",
-  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+  "Version": "1.0.3",
+  "HowToAcknowledge": "Please cite Liu, Do, & Lin (2023, Harvard Dataverse, https://doi.org/10.7910/DVN/P7LMZH), Do, Lin, & Gramann (2021, Scientific Reports, https://doi.org/10.1038/s41598-021-92246-4), and Do et al. (2020, IEEE SSCI, https://doi.org/10.1109/SSCI47803.2020.9308389)."
 }

@@ -1,45 +1,16 @@
 # Mobile Brain/Body Imaging dataset of Active Navigation tasks
 
-## What this dataset is
+## Overview
 
-BIDS (raw) EEG dataset: Mobile Brain/Body Imaging dataset of Active Navigation tasks. This deposit contains 14 participant(s); 34 EEG recording(s); task(s): mobilebodyimagingactivenavigation. Source record: https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/P7LMZH.
-This dataset contains raw EEG data, preprocessed EEG data, trial-wise data, and the code for preprocessing. We adapted the Mobile Brain/Body Imaging (MoBI) approach for physical movement of the participants. High-density EEG was recorded with synchronization to head-mounted virtual reality (VR) while participants physically performed a spatial navigation task.
+BIDS-EEG (`BIDS 1.10.0`, `DatasetType: raw`) conversion of the raw Lab Streaming Layer (`LSL`) `.xdf` recordings in Harvard Dataverse `https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/P7LMZH` (`DOI: 10.7910/DVN/P7LMZH`, `Version 1.0`, `CC0-1.0`), accompanying Do, Lin, & Gramann (2021, *Scientific Reports*, `https://doi.org/10.1038/s41598-021-92246-4`) and Do, Singh, Cortes, & Lin (2020, *IEEE SSCI*, `https://doi.org/10.1109/SSCI47803.2020.9308389`).
 
-This BIDS dataset contains 34 recordings from 14 subject labels, 15.9 h of data in total (measured from the file headers).
+- **Participant reconciliation (`14` raw XDF subjects out of `18` study participants, `15.886404` hours total):** The upstream `Participants.tab`, `processedData/` EEGLAB files, and companion papers report `18` healthy adult participants (`S08`–`S25`; age `27.8 ± 4.2` years, `2` females, `16` males). Upstream `rawData/*.xdf` files exist for **`14`** of those `18` participants (`sub-08`–`sub-13` and `sub-18`–`sub-25`; no raw `.xdf` files are deposited upstream for `S14`–`S17`), and only raw `.xdf` recordings are converted in this `DatasetType: raw` deposit (upstream `processedData/*.set/*.fdt` and trial-wise derivatives were not added). Reference-frame proclivity scores from `Participants.tab` are included in `participants.tsv`.
+- **Run label mapping (`34` BrainVision recordings, `task-mobilebodyimagingactivenavigation`):** Every recording carries an explicit `run-<k>` entity equal to the number `<k>` after the underscore in upstream `rawData/S<NN>_<k>.xdf` (missing run numbers reflect files absent from the upstream record: `sub-08`, `sub-09`, `sub-11`, `sub-12`, `sub-19`, `sub-20`, `sub-23`, `sub-25` have `run-1`..`run-3`; `sub-10` has `run-1` [`S10_1.xdf`] and `run-3` [`S10_3.xdf`]; `sub-13` has `run-2` [`S13_2.xdf`]; `sub-18` has `run-1` [`S18_1.xdf`]; and `sub-21`, `sub-22`, `sub-24` have `run-1` and `run-2`).
+- **EEG acquisition & XDF conversion (`500.0 Hz` Brain Products LiveAmp, Sydney `50 Hz` mains):** Recorded at the University of Technology Sydney using a `64`-channel equidistant **EASYCAP** and wireless **Brain Products LiveAmp** amplifier (referenced online to the electrode closest to `FCz`). Each XDF EEG stream (`64` EEG channels labeled `'1'`–`'64'` in `uV`; `3` auxiliary accelerometer channels `ACC_X/Y/Z` in milliGs excluded) was written losslessly to `IEEE_FLOAT_32` BrainVision (`.vhdr`/`.vmrk`/`.eeg`) at its nominal `500.0 Hz` sampling rate.
+- **Task events (`34/34` `*_events.tsv`):** Synchronized Unity VR navigation & workload markers (`1595`–`1783` markers per run, e.g. `Landmark_*_Disappeared`, `UserStartWalking`, `CollideWithSphere1..20`, `Landmark*Recalled`, `UserAnsweredQuestion`, `AttentionMessageDisplayed`) were extracted from each XDF file's `'Workload Experiment'` (`type='Markers'`) LSL stream relative to the first EEG sample timestamp. Pupil Capture eye-tracking streams remain in the upstream `.xdf` files.
 
+## Citation, licence, and ethics (`2026-12-06`)
 
-## Citation and contact
-
-Liu, Jia, Do, Tien‑Thong Nguyen, Lin, Chin-Teng. "Mobile Brain/Body Imaging dataset of Active Navigation tasks". https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/P7LMZH. This deposit is a BIDS conversion of that release (recordings rewritten as BrainVision float32; see What was converted).
-
-## Source
-Upstream record: Mobile Brain/Body Imaging dataset of Active Navigation tasks, https://doi.org/10.7910/DVN/P7LMZH (CC0-1.0), retrieved 2026-12-05.
-Associated publication: https://doi.org/10.1109/SSCI47803.2020.9308389
-Participant count: the upstream record's description states no participant count (its paper or other files may); the 14 subject labels come from the upstream file and folder names, and no mapping of labels to participants was added or inferred.
-
-## What was converted
-- Every recording file of the type above found in the upstream record, one BIDS recording per upstream file. Subject, session and run labels come from the upstream file and folder names; the task label comes from the upstream record title (below).
-- The 34 upstream recording files (Lab Streaming Layer XDF) were read with `bin/xdfmini.py (XDF stream header: nominal rate, channel labels, units)` and rewritten as BrainVision files (`.vhdr/.vmrk/.eeg`, IEEE float32) with MNE-Python and mne-bids. Sampling rate, channel names and units come from the source files (units stored in the XDF stream header (microvolts)); sampling rate(s) in this release: 500 Hz. Read back from the BrainVision files, the first and the last 30 000 samples of every recording agree with the source to float32 precision (largest relative difference 5.9e-08).
-- No filtering, resampling or re-referencing was applied here and no microvolt channel was removed. All channels are typed EEG (no EOG/ECG/EMG/trigger-like channel names were found).
-- Recording dates and subject fields were removed from the headers. Electrode coordinates that the file readers derive from default layouts are not included.
-- No event markers were read from the source files; no `events.tsv` content was added.
-- The file names carry no task name; the task label `mobilebodyimagingactivenavigation` was taken from the upstream record title in condensed form.
-- Channels of the XDF stream whose unit is not microvolts (unit milliGs: ACC_X, ACC_Y, ACC_Z) are not included, because this release stores EEG channels in microvolts only.
-- Each XDF file holds one EEG stream; the sampling rate is the stream's nominal rate (no clock synchronisation or resampling was applied). Marker, motion and other streams stored in the XDF files are not part of this release.
-- The upstream record offers both raw and preprocessed EEG data; only the raw recordings (the XDF files) are in this release, and no preprocessed data was added.
-
-## What was left out
-Everything in the upstream record that is not one of the recording files above (its file list is on the record page). See the upstream record above for those files. No per-subject demographics were added: `participants.tsv` lists the subject labels only.
-
-## Conversion
-
-Packaged as BIDS EEG (`DatasetType`: `raw`) with BIDS sidecars; signal values were carried over to float32 as described in What was converted. Sidecar sampling frequency: 500.0 Hz.
-
-## Licence and ethics status (2026-12-05)
-
-- Licence recorded for this deposit: CC0-1.0 (matching the open licence stated by the source record).
-- Ethics approvals recorded in dataset_description.json: The local university ethics committee approved the protocol.
-
-## At a glance
-
-- 14 participant(s); 34 EEG recording(s); task(s): mobilebodyimagingactivenavigation; device (sidecar): n/a; sampling 500.0 Hz (values carried over to float32; details in What was converted).
+- **Dataset citation (`SourceDatasets` / `Authors`):** Jia Liu, Tien-Thong Nguyen Do, & Chin-Teng Lin (2023). *Mobile Brain/Body Imaging dataset of Active Navigation tasks* (`Version 1.0`). Harvard Dataverse, `https://doi.org/10.7910/DVN/P7LMZH`.
+- **Licence:** `CC0-1.0` (Creative Commons CC0 1.0 Universal Public Domain Dedication; see `LICENSE`).
+- **Ethics approvals (`EthicsApprovals`):** `"The protocol was approved by the University of Technology Sydney (UTS) (grant number: UTS HREC REF NO. ETH17-2095)."` (verbatim from *Methods — Participants* of Do, Lin, & Gramann, 2021, *Sci. Rep.*, `https://doi.org/10.1038/s41598-021-92246-4`) and `"The local university ethics committee approved the protocol."` (verbatim from Do et al., 2020, *IEEE SSCI*, `https://doi.org/10.1109/SSCI47803.2020.9308389`).

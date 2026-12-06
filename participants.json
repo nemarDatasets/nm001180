@@ -1,5 +1,25 @@
 {
   "participant_id": {
-    "Description": "Subject label taken from the upstream file or folder names"
+    "Description": "Participant identifier matching upstream rawData/S<NN>_<k>.xdf and Participants.tab (14 subjects with raw XDF files out of 18 S08-S25 study participants)."
+  },
+  "rfp_active_percent": {
+    "Description": "Proportion of consistent reference-frame responses in the active navigation condition from upstream Participants.tab."
+  },
+  "rfp_active_proclivity": {
+    "Description": "Reference frame proclivity classification in the active navigation condition from upstream Participants.tab.",
+    "Levels": {
+      "Allo": "Allocentric navigator",
+      "Ego": "Egocentric navigator"
+    }
+  },
+  "rfp_passive_percent": {
+    "Description": "Proportion of consistent reference-frame responses in the passive navigation condition from upstream Participants.tab."
+  },
+  "rfp_passive_proclivity": {
+    "Description": "Reference frame proclivity classification in the passive navigation condition from upstream Participants.tab.",
+    "Levels": {
+      "Allo": "Allocentric navigator",
+      "Ego": "Egocentric navigator"
+    }
   }
 }

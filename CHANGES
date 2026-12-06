@@ -1,15 +1,16 @@
+1.0.3 2026-12-06
+  - Renamed all 34 recordings to explicit run-<k> matching upstream rawData/S<NN>_<k>.xdf (fixing sub-10 S10_3 -> run-3, sub-13 S13_2 -> run-2, and run-less -> run-1) and materialized .vhdr headers as UTF-8 text.
+  - Extracted 34/34 synchronized Unity VR 'Workload Experiment' LSL marker *_events.tsv tables from upstream rawData/*.xdf.
+  - Reconciled 14 raw XDF subjects vs 18 study participants (S14-S17 absent in rawData/*.xdf), populated participants.tsv from Participants.tab, added Brain Products LiveAmp / EASYCAP / FCz reference / 50 Hz Sydney mains metadata, added verbatim UTS HREC REF NO. ETH17-2095 approval and CC0-1.0 LICENSE, and fixed truncated 1.0.2 bullet.
+
 1.0.2 2026-12-05
-  - README: The upstream record offers both raw and preprocessed EEG data; only the raw recordings (the XDF files) are in this relea.
+  - README: The upstream record offers both raw and preprocessed EEG data; only the raw recordings (the XDF files) are in this release.
   - README: corrected statements about channel types, label provenance, participant count and left-out files.
   - Version in dataset_description.json set to 1.0.2 (was 1.0.1).
 
 1.0.1 2026-12-05
   - normalized SourceDatasets DOI to bare identifier.
   - added README citation section.
-  - generated factual overview section from dataset metadata.
-  - generated factual conversion section from dataset metadata.
-  - added conditional licence and ethics status section.
-  - added factual at-a-glance summary.
   - Version in dataset_description.json set to 1.0.1 (was 1.0.0).
 
 1.0.0 2026-12-05

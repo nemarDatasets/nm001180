@@ -1,18 +1,23 @@
 {
   "TaskName": "mobilebodyimagingactivenavigation",
-  "Manufacturer": "n/a",
-  "PowerLineFrequency": "n/a",
+  "Manufacturer": "Brain Products",
+  "PowerLineFrequency": 50,
   "SamplingFrequency": 500.0,
   "SoftwareFilters": "n/a",
   "RecordingDuration": 1616.766,
   "RecordingType": "continuous",
-  "EEGReference": "n/a",
+  "EEGReference": "electrode closest to FCz",
   "EEGGround": "n/a",
-  "EEGPlacementScheme": "n/a",
+  "EEGPlacementScheme": "equidistant 64-channel EASYCAP",
   "EEGChannelCount": 64,
   "EOGChannelCount": 0,
   "ECGChannelCount": 0,
   "EMGChannelCount": 0,
   "MiscChannelCount": 0,
-  "TriggerChannelCount": 0
+  "TriggerChannelCount": 0,
+  "TaskDescription": "Mobile Brain/Body Imaging (MoBI) active/passive spatial navigation and landmark homing task in head-mounted virtual reality (HTC Vive Pro + Unity), synchronized via Lab Streaming Layer (Do et al., 2020; Do, Lin, & Gramann, 2021).",
+  "ManufacturersModelName": "LiveAmp",
+  "CapManufacturer": "EASYCAP",
+  "InstitutionName": "University of Technology Sydney",
+  "InstitutionAddress": "15 Broadway, Ultimo NSW 2007, Australia"
 }

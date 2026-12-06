@@ -1,15 +1,15 @@
-participant_id
-sub-08
-sub-09
-sub-10
-sub-11
-sub-12
-sub-13
-sub-18
-sub-19
-sub-20
-sub-21
-sub-22
-sub-23
-sub-24
-sub-25
+participant_id	rfp_active_percent	rfp_active_proclivity	rfp_passive_percent	rfp_passive_proclivity
+sub-08	0.7000	Allo	0.9750	Allo
+sub-09	0.9474	Allo	n/a	n/a
+sub-10	0.9000	Allo	1.0000	Allo
+sub-11	0.9500	Allo	1.0000	Allo
+sub-12	0.9444	Allo	n/a	n/a
+sub-13	0.7143	Ego	0.5500	Allo
+sub-18	0.9286	Allo	0.8000	Allo
+sub-19	0.8095	Allo	0.8250	Allo
+sub-20	1.0000	Allo	0.9750	Allo
+sub-21	0.9286	Allo	0.6500	Allo
+sub-22	1.0000	Allo	1.0000	Ego
+sub-23	1.0000	Allo	0.7250	Allo
+sub-24	1.0000	Allo	0.9000	Ego
+sub-25	1.0000	Allo	0.8500	Ego
